@@ -20,7 +20,7 @@ export interface Service {
 
 export const homepage = {
   slug: "",
-  title: "Water Damage Restoration Fort Mill, SC | Carolina Pro Restoration",
+  title: "Water Damage Restoration Fort Mill SC | Carolina Pro Restoration",
   h1Lines: ["Water Damage Restoration in Fort Mill, SC — One Team From Extraction to Rebuild"],
   metaDescription:
     "Fort Mill's 24/7 water damage team — extraction, structural drying & full rebuild by one local crew. SC licensed, IICRC certified. Call (980) 277-3700.",
