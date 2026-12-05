@@ -3,6 +3,8 @@ export interface BlogBlock { tag: string; html: string; }
 export interface BlogPost {
   slug: string;
   title: string;
+  /** Full <title> tag (<=55 chars, no brand suffix). Falls back to `${title} | Carolina Pro Restoration`. */
+  seoTitle?: string;
   description: string;
   date: string;        // ISO yyyy-mm-dd
   dateLabel: string;   // human-readable
@@ -16,7 +18,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'water-damage-charlotte-nc-first-24-hours',
     title: 'Water Damage in Charlotte NC: What to Do in the First 24 Hours',
-    description: 'Water damage in Charlotte NC spreads fast — mold can start in 24 hours. Here’s what to do, what it costs, and why one contractor handling everything matters.',
+    seoTitle: 'Water Damage in Charlotte NC: What to Do in 24 Hours',
+    description: 'Water damage in Charlotte NC spreads fast, and mold can start in 24 hours. Here’s what to do, what it costs, and why one contractor for everything matters.',
     date: '2026-04-02', dateLabel: 'April 2, 2026', readMinutes: 8,
     tags: ['water damage restoration Charlotte', 'Mecklenburg County', 'Charlotte water damage repair', 'emergency water removal Charlotte', 'water damage cost Charlotte', 'IICRC certified restoration'],
     imageFile: 'water-damage-charlotte-nc-first-24-hours.jpg',
@@ -76,6 +79,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'swift-water-damage-solutions-in-matthews',
     title: 'Water Damage Restoration in Matthews NC: What Homeowners Need to Know',
+    seoTitle: 'Water Damage Restoration in Matthews NC: What to Know',
     description: 'Water damage in Matthews NC? Learn what to do in the first hour, what it costs, and how Carolina Pro Restoration responds 24/7 across Mecklenburg County.',
     date: '2026-03-18', dateLabel: 'March 18, 2026', readMinutes: 9,
     tags: ['water extraction', 'Matthews NC', 'IICRC certified', 'emergency water removal', 'Mecklenburg County', 'water damage restoration'],
@@ -297,7 +301,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'why-tega-cay-homes-on-the-lake-wylie-peninsula-get-water-damage-faster-than-you-think',
     title: 'Why Tega Cay Homes on Lake Wylie Get Water Damage Faster Than You Think',
-    description: 'Tega Cay sits on Lake Wylie with a high water table, aging pipes, and new construction runoff. Learn why peninsula homes face water damage risks year-round.',
+    seoTitle: 'Why Tega Cay Lake Wylie Homes Get Water Damage Faster',
+    description: 'Tega Cay sits on Lake Wylie with a high water table, aging pipes, and new construction runoff. Learn why peninsula homes face water damage risk year-round.',
     date: '2026-03-11', dateLabel: 'March 11, 2026', readMinutes: 6,
     tags: ['Tega Cay SC', 'water damage restoration', 'Lake Wylie', 'York County', 'crawlspace moisture', 'water damage prevention'],
     imageFile: 'why-tega-cay-homes-on-the-lake-wylie-peninsula-get-water-damage-faster-than-you-think.jpg',
@@ -346,6 +351,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'professional-mold-inspections-air-quality-testing-trusted-service-for-fort-mill-and-charlotte',
     title: 'Mold Air Quality Testing in Fort Mill & Charlotte',
+    seoTitle: 'Mold Air Quality Testing in Fort Mill & Charlotte',
     description: 'Mold can harm your health and your property. Learn what mold inspections and air quality testing involve, and when to call Carolina Pro Restoration.',
     date: '2026-02-13', dateLabel: 'February 13, 2026', readMinutes: 5,
     tags: ['Charlotte NC', 'indoor air quality', 'air quality testing', 'Fort Mill SC', 'mold remediation', 'mold inspection'],
@@ -420,7 +426,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'safe-effective-black-mold-removal-what-to-expect-and-typical-costs',
     title: 'Safe, Effective Black Mold Removal: What to Expect and Typical Costs',
-    description: 'Black mold can appear within 24–72 hours after moisture exposure. Learn how professionals identify and safely remove Stachybotrys chartarum and what it costs.',
+    seoTitle: 'Black Mold Removal: What to Expect and Typical Costs',
+    description: 'Black mold can appear within 24–72 hours after moisture exposure. Learn how pros identify and safely remove Stachybotrys chartarum and what it costs.',
     date: '2026-02-12', dateLabel: 'February 12, 2026', readMinutes: 6,
     tags: ['Charlotte NC', 'black mold removal', 'mold removal cost', 'Fort Mill SC', 'Stachybotrys', 'mold remediation'],
     imageFile: 'safe-effective-black-mold-removal-what-to-expect-and-typical-costs.jpg',
@@ -512,6 +519,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'professional-crawl-space-vapor-barrier-installation-moisture-control-mold-prevention',
     title: 'Professional Crawl Space Vapor Barrier Installation',
+    seoTitle: 'Professional Crawl Space Vapor Barrier Installation',
     description: 'A crawlspace vapor barrier stops ground moisture before it becomes mold, wood rot, or musty air. Learn how installation works and when to replace yours.',
     date: '2026-02-11', dateLabel: 'February 11, 2026', readMinutes: 6,
     tags: ['mold prevention', 'crawlspace vapor barrier', 'Fort Mill SC', 'York County', 'crawlspace encapsulation', 'crawlspace moisture'],
@@ -576,7 +584,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'why-encapsulate-your-crawl-space-reduce-moisture-stop-mold-and-lower-energy-bills',
     title: 'Why Encapsulate Your Crawl Space? Stop Mold and Lower Energy Bills',
-    description: 'Crawlspace encapsulation reduces moisture, stops mold, and can lower energy bills. Learn why Fort Mill & Charlotte homeowners choose it over vented crawlspaces.',
+    seoTitle: 'Why Encapsulate Your Crawl Space? Stop Mold, Cut Bills',
+    description: 'Crawlspace encapsulation reduces moisture, stops mold, and can cut energy bills. See why Fort Mill & Charlotte homeowners pick it over vented crawlspaces.',
     date: '2026-02-10', dateLabel: 'February 10, 2026', readMinutes: 6,
     tags: ['mold prevention', 'Charlotte NC', 'Fort Mill SC', 'energy savings', 'crawlspace encapsulation', 'crawlspace moisture'],
     imageFile: 'why-encapsulate-your-crawl-space-reduce-moisture-stop-mold-and-lower-energy-bills.jpg',
@@ -636,7 +645,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'fort-mill-water-damage-restoration-when-flooding-hits-history-risks-and-how-to-protect-your-home',
     title: 'Fort Mill Water Damage Restoration: Flooding History, Risks & Protection',
-    description: 'Fort Mill sees flooding from Sugar Creek, heavy storms, and aging plumbing. Learn the history of water damage in York County and how to protect your home year-round.',
+    seoTitle: 'Fort Mill Flooding: Water Damage Risks & Protection',
+    description: 'Fort Mill sees flooding from Sugar Creek, heavy storms, and aging plumbing. Learn York County’s water damage history and how to protect your home.',
     date: '2026-01-02', dateLabel: 'January 2, 2026', readMinutes: 6,
     tags: ['flooding history', 'storm damage', 'Fort Mill SC', 'water damage restoration', 'Sugar Creek flooding', 'York County'],
     imageFile: 'fort-mill-water-damage-restoration-when-flooding-hits-history-risks-and-how-to-protect-your-home.jpg',
@@ -690,6 +700,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'pineville-nc-commercial-district-business-water-damage-protection',
     title: 'Pineville NC Commercial District: Business Water Damage Protection',
+    seoTitle: 'Pineville NC Business Water Damage Protection',
     description: 'Learn how Pineville NC businesses protect against water damage and minimize disruption, plus commercial restoration strategies and fast emergency response.',
     date: '2025-08-08', dateLabel: 'August 8, 2025', readMinutes: 3,
     tags: ['emergency response', 'Charlotte NC', 'commercial water damage', 'business restoration', 'Pineville NC', 'water damage restoration'],
@@ -877,7 +888,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'rock-hill-historic-downtown-special-water-damage-restoration-for-older-buildings',
     title: 'Rock Hill Historic Downtown: Water Damage Restoration for Older Buildings',
-    description: 'Rock Hill’s historic downtown buildings need specialized water damage restoration. Learn how we preserve character while ensuring safety and proper restoration.',
+    seoTitle: 'Rock Hill Historic Downtown: Water Damage Restoration',
+    description: 'Rock Hill’s historic downtown buildings need specialized water damage restoration. Learn how we preserve their character while restoring them safely.',
     date: '2025-08-01', dateLabel: 'August 1, 2025', readMinutes: 3,
     tags: ['historic buildings', 'water damage restoration', 'York County', 'Rock Hill SC', 'structural drying', 'older homes'],
     imageFile: 'rock-hill-historic-downtown-special-water-damage-restoration-for-older-buildings.jpg',
@@ -919,7 +931,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'pineville-nc-border-properties-water-damage-challenges-near-charlotte',
     title: 'Pineville NC Water Damage: What Border Properties Face That Other Homes Don\'t',
-    description: 'Pineville NC homes near the Charlotte border face water damage risks: rapid development, aging infrastructure, dual-jurisdiction issues. Learn how to fix them.',
+    seoTitle: 'Pineville NC Water Damage: Border Property Risks',
+    description: 'Pineville NC homes near the Charlotte border face water damage risks: rapid development, aging infrastructure, dual-jurisdiction issues. Learn the fixes.',
     date: '2025-07-25', dateLabel: 'July 25, 2025', readMinutes: 9,
     tags: ['Charlotte NC', 'Pineville NC', 'Mecklenburg County', 'water damage restoration', 'stormwater drainage', 'contractor credentials'],
     imageFile: 'pineville-nc-border-properties-water-damage-challenges-near-charlotte.jpg',
@@ -966,6 +979,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'indian-land-new-construction-water-damage-prevention-for-growing-neighborhoods',
     title: 'Indian Land New Construction: Water Damage Risks Builders Don\'t Warn You About',
+    seoTitle: 'Indian Land New Construction: Water Damage Risks',
     description: 'New homes in Indian Land SC have water damage risks buyers don’t expect. Learn what causes them in Mill Creek and Brayden, and how to catch them early.',
     date: '2025-07-22', dateLabel: 'July 22, 2025', readMinutes: 10,
     tags: ['Mill Creek', 'Lancaster County', 'Indian Land SC', 'Brayden', 'crawlspace encapsulation', 'new construction'],
@@ -1018,7 +1032,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'rock-hill-clay-soil-problems-why-your-home-needs-special-water-damage-protection',
     title: 'Rock Hill Clay Soil Problems: Water Damage Protection for Your Home',
-    description: 'Rock Hill’s clay soil creates water damage risks. Learn how Cherry Park, Ebenezer, and India Hook homeowners protect against flooding and foundation problems.',
+    seoTitle: 'Rock Hill Clay Soil: Water Damage Protection for Homes',
+    description: 'Rock Hill’s clay soil creates water damage risks. Learn how Cherry Park, Ebenezer, and India Hook homes avoid flooding and foundation problems.',
     date: '2025-07-20', dateLabel: 'July 20, 2025', readMinutes: 4,
     tags: ['crawlspace flooding', 'water damage restoration', 'clay soil', 'York County', 'Rock Hill SC', 'foundation moisture'],
     imageFile: 'rock-hill-clay-soil-problems-why-your-home-needs-special-water-damage-protection.jpg',
@@ -1075,7 +1090,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'summer-storm-season-alert-protecting-your-fort-mill-home-from-water-damage',
     title: 'Summer Storm Season Alert: Protecting Your Fort Mill Home from Water Damage',
-    description: 'Fort Mill homes face water damage risk in summer storm season. Learn how to protect Baxter Village, Springfield, and Regent Park homes before the next storm.',
+    seoTitle: 'Summer Storm Season: Protect Your Fort Mill Home',
+    description: 'Fort Mill homes face water damage risk in summer storm season. Learn how to protect Baxter Village, Springfield, and Regent Park homes before storms hit.',
     date: '2025-07-15', dateLabel: 'July 15, 2025', readMinutes: 4,
     tags: ['emergency response', 'storm damage', 'Fort Mill SC', 'York County', 'water damage prevention', 'Baxter Village'],
     imageFile: 'summer-storm-season-alert-protecting-your-fort-mill-home-from-water-damage.jpg',
@@ -1326,7 +1342,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'discover-crawlspace-encapsulation-advantages-in-fort-mill',
     title: 'Discover Crawlspace Encapsulation Advantages in Fort Mill',
-    description: 'Crawlspace encapsulation in Fort Mill reduces humidity, prevents mold, and protects floors and framing. Learn the advantages and how Carolina Pro handles it.',
+    seoTitle: 'Crawlspace Encapsulation Advantages in Fort Mill',
+    description: 'Crawlspace encapsulation in Fort Mill reduces humidity, prevents mold, and protects floors and framing. See the advantages and how Carolina Pro handles it.',
     date: '2025-02-08', dateLabel: 'February 8, 2025', readMinutes: 11,
     tags: ['mold prevention', 'Fort Mill SC', 'York County', 'crawlspace encapsulation', 'waterproofing', 'crawlspace moisture'],
     imageFile: 'discover-crawlspace-encapsulation-advantages-in-fort-mill.jpg',
