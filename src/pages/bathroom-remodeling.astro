@@ -43,7 +43,7 @@ const serviceSchema = {
   serviceType: "Bathroom Remodeling",
   name: "Bathroom Remodeling",
   url: pageUrl,
-  description: "Bathroom remodeling and reconstruction in Fort Mill & Charlotte. Water-damage rebuilds, tub and shower replacement, tile, vanities, and subfloor repair. Call (980) 277-3700.",
+  description: "Bathroom remodeling in Fort Mill & Charlotte. Water-damage rebuilds, tub and shower replacement, tile, vanities, and subfloor repair. Call (980) 277-3700.",
   provider: { "@id": `${origin}/#business` },
   areaServed: site.schema.areaServed.map((c) => ({ "@type": "City", name: c.name })),
   mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
@@ -53,7 +53,7 @@ const serviceSchema = {
 
 <BaseLayout
   title={"Bathroom Remodeling & Reconstruction | Fort Mill & Charlotte"}
-  description={"Bathroom remodeling and reconstruction in Fort Mill & Charlotte. Water-damage rebuilds, tub and shower replacement, tile, vanities, and subfloor repair. Call (980) 277-3700."}
+  description={"Bathroom remodeling in Fort Mill & Charlotte. Water-damage rebuilds, tub and shower replacement, tile, vanities, and subfloor repair. Call (980) 277-3700."}
   path={path}
   schema={[serviceSchema, ...faqSchema]}
   breadcrumb={[
