@@ -57,6 +57,7 @@ import imgKitchenAfter from "@assets/images/organic/kitchen-after.jpg";
 // Distinct, topical hero per service. storm-damage keeps its organic photo.
 const heroImages: Record<string, ImageMetadata> = {
   "water-damage-restoration": heroWaterDamage,
+  "water-mitigation": heroWaterDamage,
   "storm-damage": heroStorm,
   "sewage-cleanup": heroSewage,
   "burst-pipe-repair": heroBurstPipe,
@@ -78,6 +79,7 @@ const heroImg = heroImages[service] ?? heroGeneral;
 
 // Real on-the-job photo + blurb, per service.
 const actionShots: Record<string, { img: ImageMetadata; alt: string; heading: string; text: string }> = {
+  "water-mitigation": { img: imgThermal, alt: "Thermal imaging camera showing hidden moisture in a wall during water mitigation in Fort Mill, SC", heading: "We find the water you cannot see", text: "FLIR thermal imaging and moisture meters map every wet spot before we dry, so nothing hides inside the walls to grow mold later." },
   "water-damage-restoration": { img: imgWaterExtraction, alt: "Carolina Pro Restoration technician extracting water from a home in Fort Mill, SC", heading: "We pull the water out — then dry it right", text: "Truck-mounted extraction, commercial air movers and dehumidifiers, and daily moisture readings until the structure is verified dry." },
   "storm-damage": { img: imgStormMuckout, alt: "Carolina Pro Restoration technicians in hard hats clearing flood debris from a storm-damaged building", heading: "When the storm hits hard, we show up", text: "Flood muck-outs, fallen-tree and wind damage, emergency tarping and board-up, then the full rebuild. One IICRC-certified crew from the first debris haul to the final coat of paint." },
   "sewage-cleanup": { img: imgFloodCrew, alt: "Technician removing contaminated water and debris in protective gear", heading: "Biohazard-safe sewage cleanup", text: "We remove the contaminated water and ruined materials in full PPE, disinfect every surface, dry the space, and rebuild what we tear out." },

@@ -127,7 +127,7 @@ export const site = {
     ],
     // Core services offered — becomes a makesOffer list on the business node.
     services: [
-      "Water Damage Restoration", "Storm Damage Restoration", "Sewage Cleanup",
+      "Water Damage Restoration", "Water Mitigation", "Storm Damage Restoration", "Sewage Cleanup",
       "Burst Pipe Repair", "Basement Flooding Cleanup", "Mold Removal",
       "Fire Damage Restoration", "Air Duct Cleaning", "Crawlspace Encapsulation",
       "Basement & Foundation Waterproofing", "Reconstruction & Rebuild",
@@ -180,6 +180,7 @@ export const nav: NavItem[] = [
     label: "Water Damage 24/7",
     children: [
       { label: "Water Damage Restoration", href: "/water-damage-restoration" },
+      { label: "Water Mitigation", href: "/water-mitigation" },
       { label: "Storm Damage", href: "/storm-damage" },
       { label: "Sewage Cleanup", href: "/sewage-cleanup" },
       { label: "Burst Frozen Pipes", href: "/burst-pipe-repair" },
