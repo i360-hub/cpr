@@ -108,6 +108,10 @@ const REDIRECTS = {
 
   // --- Old landing pages & un-migrated blog posts still indexed in Google ---
   "/expert-contractor-for-water-damage-restoration-in-fort-mill": "/",
+  // The /blog/ twin of the slug above: without this exact match (consulted
+  // before the splats), the /blog/* splat rewrites it to the non-blog slug
+  // first and it takes two 301 hops to reach /. Point it straight at /.
+  "/blog/expert-contractor-for-water-damage-restoration-in-fort-mill": "/",
   "/water-damage-restoration-in-fort-mill-charlotte-rapid-trusted-emergency-service-by-carolina-pro-restoration": "/",
   "/fast-trusted-water-damage-restoration-in-fort-mill-sc-24-7-emergency-response": "/",
   "/water-damage-restoration-rock-hill-sc-your-trusted-local-experts": "/water-damage-restoration-rock-hill-sc",
