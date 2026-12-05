@@ -51,7 +51,7 @@ export const services: Service[] = [
     navLabel: "Storm Damage",
     gridTitle: "Storm Damage",
     group: "water",
-    title: "Storm Damage Cleanup | Charlotte Area 24/7",
+    title: "Storm Damage Restoration in Fort Mill & Charlotte | Carolina Pro Restoration",
     h1Lines: ["Storm Damage Restoration", "in Fort Mill & Charlotte"],
     metaDescription:
       "Need expert storm damage cleanup and restoration in Charlotte, NC? Carolina Pro Restoration is here to help. Learn more and get started today!",
@@ -61,7 +61,7 @@ export const services: Service[] = [
     navLabel: "Sewage Cleanup",
     gridTitle: "Sewage Cleanup",
     group: "water",
-    title: "Sewage Cleanup | Charlotte Area 24/7",
+    title: "Sewage Cleanup in Fort Mill & Charlotte | Carolina Pro Restoration",
     h1Lines: ["Sewage Cleanup in Fort Mill & Charlotte", "Safe, Fast, and Done Right"],
     metaDescription:
       "Protect your home with 24/7 sewage cleanup and removal services in Charlotte, NC. Carolina Pro Restoration is here to help. Learn more!",
@@ -71,7 +71,7 @@ export const services: Service[] = [
     navLabel: "Burst Frozen Pipes",
     gridTitle: "Burst & Frozen Pipes",
     group: "water",
-    title: "Burst Frozen Pipes Clean Up | Charlotte Area 24/7",
+    title: "Burst Pipe Repair in Fort Mill & Charlotte | Carolina Pro Restoration",
     h1Lines: ["Burst Pipe Repair in", "Fort Mill & Charlotte"],
     metaDescription:
       "Carolina Pro Restoration offers 24/7 emergency burst pipe cleanup and mold testing in Charlotte, NC. Fast, professional service. Learn more now!",
@@ -91,8 +91,8 @@ export const services: Service[] = [
     navLabel: "Mold Removal",
     gridTitle: "Mold Removal",
     group: "moisture",
-    title: "Mold Removal Fort Mill, SC | Carolina Pro Restoration",
-    h1Lines: ["Mold Removal in Fort Mill, SC"],
+    title: "Mold Removal & Remediation | Fort Mill & Charlotte | Carolina Pro Restoration",
+    h1Lines: ["Mold Removal in Fort Mill & Charlotte"],
     metaDescription:
       "Full containment, HEPA air scrubbing, post-remediation air testing & complete rebuild. IICRC certified. Fort Mill, SC 24/7. (980) 277-3700.",
   },
@@ -111,7 +111,7 @@ export const services: Service[] = [
     navLabel: "Crawlspace Issues",
     gridTitle: "Crawl Space Encapsulation",
     group: "moisture",
-    title: "Crawlspace Services | Carolina Pro Restoration",
+    title: "Crawl Space Encapsulation in Fort Mill & Charlotte | Carolina Pro Restoration",
     h1Lines: ["Crawl Space Encapsulation", "in Fort Mill & Charlotte"],
     metaDescription:
       "Keep your property safe from moisture with expert crawlspace encapsulation services from Carolina Pro Restoration. Customized solutions for lasting protection.",
@@ -121,7 +121,7 @@ export const services: Service[] = [
     navLabel: "Waterproofing",
     gridTitle: "Waterproofing",
     group: "moisture",
-    title: "Water Proofing Services | Carolina Pro Restoration",
+    title: "Basement & Crawl Space Waterproofing in Fort Mill & Charlotte | Carolina Pro Restoration",
     h1Lines: ["Basement & Crawl Space Waterproofing", "Stop Water Before It Gets In"],
     metaDescription:
       "Carolina Pro Restoration offers expert waterproofing & mold remediation. Get 24/7 emergency help for water damage. Contact us!",
