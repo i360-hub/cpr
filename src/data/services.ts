@@ -38,6 +38,15 @@ export const services: Service[] = [
       "24/7 water damage restoration — emergency extraction, structural drying, and full rebuild. IICRC certified. We bill your insurance directly. Call 980-277-3700.",
   },
   {
+      slug: "water-mitigation",
+      navLabel: "Water Mitigation",
+      gridTitle: "Water Mitigation",
+      group: "water",
+      title: 'Water Mitigation Fort Mill, SC | Carolina Pro Restoration',
+      h1Lines: ['Water Mitigation in Fort Mill', 'The First Hours Decide the Loss'],
+      metaDescription: 'Emergency water mitigation in Fort Mill, SC. IICRC certified crews extract, dry, and stop the damage before it spreads. Call (980) 277-3700, answered 24/7.',
+    },
+  {
     slug: "storm-damage",
     navLabel: "Storm Damage",
     gridTitle: "Storm Damage",

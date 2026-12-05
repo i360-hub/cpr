@@ -110,7 +110,8 @@ export const servicePages: Record<string, ServicePageData> = {
       { title: 'Burst Pipe Repair', text: 'A burst or frozen pipe is one of the most common causes of water damage.', href: '/burst-pipe-repair' },
       { title: 'Sewage Cleanup', text: 'When the water is contaminated, we handle the safe, sanitized cleanup.', href: '/sewage-cleanup' },
       { title: 'Basement Flooding', text: 'Water heads for the lowest level of your home. We pump it out and dry it.', href: '/basement-flooding' },
-      { title: 'Mold Removal', text: 'Water left too long grows mold. We remove it and stop it returning.', href: '/mold-removal' }
+      { title: 'Mold Removal', text: 'Water left too long grows mold. We remove it and stop it returning.', href: '/mold-removal' },
+      { title: 'Water Mitigation', text: 'The emergency first phase: fast extraction, drying, and mold treatment before the loss grows.', href: '/water-mitigation' }
     ] },
     reviewsTitle: 'Trusted by Homeowners and Property Managers', reviewsSub: 'Rated 4.9 stars across 40+ Google reviews. From emergency water removal to full rebuilds, here is what people say about working with Carolina Pro Restoration.',
     finalCta: 'Need Water Damage Help? Talk to Our Team Now.', contactHeading: 'Get Water Damage Help Now', contactDesc: 'Water won\'t wait, and neither do we. Call or text for a fast response, or send us the details and we\'ll get right back to you.',
@@ -127,6 +128,230 @@ export const servicePages: Record<string, ServicePageData> = {
       'One crew from cleanup to rebuild',
     ],
   },
+  "water-mitigation": {
+  hero: {
+    emergencyTag: '🚨 24/7 Emergency Water Mitigation Response',
+    subtitle: 'Water mitigation is the emergency first phase, pulling out the water, removing what cannot be saved, drying the structure, and treating for mold. Every hour you wait, the damage spreads and the repair bill grows. We are based in Fort Mill and aim to reach you in 60 minutes or less, often 25 to 35 minutes locally.',
+    trustSignals: ['40+ 5-Star Google Reviews', 'SC Licensed & Fully Insured', 'IICRC Certified Technicians', 'Direct Insurance Billing'],
+    secondaryCta: 'Request an Assessment',
+  },
+  timeline: {
+    title: 'What Delay Does to a Water Loss',
+    sub: 'Water does not sit still. It wicks into drywall, soaks subfloor, and feeds mold. Here is how a small leak turns into a big one.',
+    ctaLabel: 'The faster mitigation starts, the more of your home we can save. Call anytime. We\'re here 24/7.',
+    cards: [
+      {
+        badge: 'First Hour',
+        title: 'Water Spreads',
+        text: 'Water travels along floors and wicks up drywall and baseboards. What looks like a puddle is already under the flooring and inside the walls.',
+      },
+      {
+        badge: '24 to 48 Hours',
+        title: 'Mold Begins',
+        text: 'Mold can start growing within 24 to 48 hours on damp surfaces. Drywall swells, flooring lifts, and odors set in. Category 1 clean water starts turning Category 2.',
+      },
+      {
+        badge: 'Days Later',
+        title: 'Structural Damage',
+        text: 'Subfloor and framing stay wet. Trim warps, cabinets delaminate, and mold moves into the wall cavity. More materials now have to be torn out instead of dried.',
+      },
+      {
+        title: 'We Stop the Spread',
+        text: 'We stop the source, map the moisture with FLIR, and extract fast with truck-mounted units that move 200+ gallons an hour. Early mitigation saves materials and keeps the loss small.',
+        badge: 'Our Response',
+        resolve: true,
+      },
+    ],
+  },
+  signs: {
+    title: 'Signs You Need Mitigation Now',
+    sub: 'If you see any of these, the clock is already running. Call before you start pulling things apart.',
+    note: 'When in doubt, call. A 2 minute call can tell you whether you have an emergency on your hands.',
+    signs: [
+      'Standing water on the floor',
+      'Water spreading across the room',
+      'Wet, soft, or bulging drywall',
+      'Ceiling stains or sagging',
+      'Buckled or lifting flooring',
+      'A musty or damp smell',
+      'Water dripping from a light fixture',
+      'A pipe or supply line leaking',
+      'Water heater pooling at the base',
+      'Washer or dishwasher overflow',
+      'Wet carpet or soaked padding',
+      'Water in the crawlspace or basement',
+    ],
+  },
+  scenarios: {
+    title: 'Common Water Emergencies We Mitigate',
+    sub: 'Different sources call for different steps. Here is what we handle most in Fort Mill and the surrounding area.',
+    ctaLabel: 'Get help now',
+    scenarios: [
+      {
+        icon: 'droplet',
+        title: 'Burst Pipe',
+        text: 'A split or frozen line can release gallons per minute. In older Baxter Village homes, Dura-PEX plumbing is prone to pinhole leaks that soak walls before anyone notices.',
+        linkLabel: 'Get help now',
+        href: '/contact-us',
+      },
+      {
+        icon: 'droplet',
+        title: 'Appliance Leak',
+        text: 'Dishwashers, washing machines, and ice makers fail behind cabinets and walls. The water hides until the flooring buckles or the ceiling below shows a stain.',
+        linkLabel: 'Get help now',
+        href: '/contact-us',
+      },
+      {
+        icon: 'droplet',
+        title: 'Water Heater Failure',
+        text: 'A ruptured tank dumps 40 or more gallons at once, usually into a closet, garage, or crawlspace. We extract fast and dry the structure before it wicks further.',
+        linkLabel: 'Get help now',
+        href: '/contact-us',
+      },
+      {
+        icon: 'storm',
+        title: 'Storm or Flood Intrusion',
+        text: 'York County gets about 44 inches of rain a year, and clay-heavy soil drains poorly. Hurricane Helene flooded crawlspaces across the area in 2024.',
+        linkLabel: 'Get help now',
+        href: '/contact-us',
+      },
+      {
+        icon: 'hazard',
+        title: 'Sewage Backup',
+        text: 'A sewer or drain backup is Category 3 black water. It needs careful removal and disinfection, not just extraction, to keep your family safe.',
+        linkLabel: 'Learn more',
+        href: '/sewage-cleanup',
+      },
+      {
+        icon: 'home',
+        title: 'Roof Leak',
+        text: 'Rain finds its way through flashing and old shingles into the attic and down the walls. We trace the moisture with thermal imaging and dry it before mold takes hold.',
+        linkLabel: 'Get help now',
+        href: '/contact-us',
+      },
+    ],
+  },
+  process: {
+    title: 'Our Water Mitigation Process',
+    sub: 'Mitigation is the emergency part. Here is exactly what our crew does, step by step, from the moment we arrive.',
+    ctaLabel: 'Start your mitigation',
+    steps: [
+      {
+        title: 'Stop the Source',
+        text: 'We find and stop the water first. Shutting off the supply or fixing the failure point is the only way to keep drying from being a losing battle.',
+      },
+      {
+        title: 'Map the Moisture',
+        text: 'We use FLIR thermal imaging and moisture meters to find water you cannot see, inside walls, under flooring, and in the subfloor. You cannot dry what you have not found.',
+      },
+      {
+        title: 'Extract the Water',
+        text: 'Truck-mounted extractors move 200+ gallons an hour. We pull out standing water and remove materials that cannot be saved, like soaked padding and swollen drywall.',
+      },
+      {
+        title: 'Dry and Monitor',
+        text: 'Commercial low-grain dehumidifiers and air movers dry the structure. We take daily moisture readings and log them so progress is documented, not guessed.',
+      },
+      {
+        title: 'Treat and Verify Dry',
+        text: 'We apply EPA-registered antimicrobial to treat for mold, then confirm every surface reads dry against readings for unaffected materials. Mitigation is complete when the structure is verified dry.',
+      },
+    ],
+  },
+  categories: {
+    title: 'Water Categories Guide Every Step',
+    sub: 'The category of water decides what can be saved and what safety steps we take. We assess this before anything else.',
+    note: 'Clean water can turn grey or black the longer it sits. That is one more reason fast mitigation matters.',
+    categories: [
+      { key: 'clean', number: 'Category 1', risk: 'Lowest Risk', name: 'Clean Water', desc: 'Water from a clean source like a supply line or water heater. If we reach it fast, most materials can be dried in place and saved.', sources: ['Burst pipes', 'Supply line breaks', 'Overflowing tubs or sinks', 'Rainwater', 'Melting ice or snow'] },
+      { key: 'grey', number: 'Category 2', risk: 'Health Hazard', name: 'Grey Water', desc: 'Water with some contamination, such as a dishwasher or washing machine overflow. Some porous materials have to be removed, and surfaces are disinfected.', sources: ['Washing machine overflow', 'Dishwasher leaks', 'Toilet overflow (urine only)', 'Sump pump failure', 'Broken aquariums'] },
+      { key: 'black', number: 'Category 3', risk: 'Severe Health Threat', name: 'Black Water', desc: 'Grossly contaminated water from sewage or flooding. Affected porous materials come out, and everything is disinfected to protect your health.', sources: ['Sewage backups', 'Toilet backflow (fecal)', 'Rising floodwater', 'River or creek overflow', 'Standing water over 48 hrs'] }
+    ],
+  },
+  differentiators: {
+    title: 'Why Homeowners Call Us First',
+    sub: 'Not every company does mitigation the same way. Here is how we compare.',
+    rows: [
+      { feature: 'Answers the phone 24/7', others: 'sometimes', cpr: 'yes' },
+      { feature: '60 minutes or less response goal', others: 'sometimes', cpr: 'yes' },
+      { feature: 'IICRC certified technicians', others: 'sometimes', cpr: 'yes' },
+      { feature: 'FLIR thermal imaging to find hidden water', others: 'sometimes', cpr: 'yes' },
+      { feature: 'Daily logged moisture readings', others: 'no', cpr: 'yes' },
+      { feature: 'Verifies the structure is dry before finishing', others: 'sometimes', cpr: 'yes' },
+      { feature: 'Same crew continues into the rebuild', others: 'no', cpr: 'yes' },
+      { feature: 'Direct insurance billing in Xactimate', others: 'sometimes', cpr: 'yes' },
+      { feature: 'English and Spanish spoken', others: 'sometimes', cpr: 'yes' },
+    ],
+  },
+  insurance: {
+    title: 'We Work Directly With Your Insurance',
+    desc: 'Mitigation is almost always the covered part of a water loss, and acting fast is what your policy expects. We handle the paperwork so you can focus on your home.',
+    points: [
+      'Estimates written in Xactimate, the standard insurers use',
+      'Daily photo and moisture-reading documentation of the loss',
+      'Direct insurance billing on covered work',
+      'You pay your deductible and nothing beyond it on covered work',
+      'We speak with your adjuster so you do not have to translate',
+    ],
+  },
+  faqTitle: 'Water Mitigation Questions',
+  faqSub: 'Straight answers to what homeowners ask us most during an emergency.',
+  faqCtaLabel: 'Talk to a technician',
+  faq: [
+    {
+      q: 'What is water mitigation?',
+      a: 'Water mitigation is the emergency part: pulling out the water, removing what cannot be saved, drying the structure, and treating for mold. It is what stops a small loss from becoming a big one. The goal is to protect your home before any rebuilding begins.',
+    },
+    {
+      q: 'What is the difference between mitigation and restoration?',
+      a: 'Mitigation is the emergency work of extracting, drying, and treating. Restoration is the rebuild, putting back drywall, flooring, and finishes. Our same crew carries your project from mitigation straight through <a href="/water-damage-restoration">water damage restoration</a>, so nothing gets handed off or lost.',
+    },
+    {
+      q: 'How fast does mitigation need to start?',
+      a: 'As fast as possible. Mold can start growing within 24 to 48 hours, and water keeps wicking into walls and subfloor the whole time. We are based in Fort Mill and typically reach local homes in 25 to 35 minutes, with a goal of 60 minutes or less across our service area. Call <a href="tel:9802773700">(980) 277-3700</a> any time.',
+    },
+    {
+      q: 'Is water mitigation covered by insurance?',
+      a: 'Mitigation is usually the covered part of a sudden water loss, and most policies expect you to act quickly to limit the damage. We write estimates in Xactimate and bill your insurer directly. On covered work, you pay your deductible and nothing beyond it.',
+    },
+    {
+      q: 'What happens if I wait?',
+      a: 'The loss grows. Water spreads under flooring and into walls, clean water turns grey or black, and mold can take hold within 24 to 48 hours. Materials that could have been dried in place end up being torn out and rebuilt. Waiting almost always makes the job larger.',
+    },
+    {
+      q: 'Does Carolina Pro Restoration also do the rebuild?',
+      a: 'Yes. The same crew that handles your mitigation continues into the rebuild, so there is no second company and no gap. See our full <a href="/water-damage-restoration">water damage restoration</a> page for how the repair phase works.',
+    },
+    {
+      q: 'How do you know the structure is dry?',
+      a: 'We take daily moisture readings and log them, then compare affected materials against readings for unaffected areas of your home. Mitigation is only complete when every surface reads dry, not when it looks dry. That documentation also supports your insurance claim.',
+    },
+  ],
+  related: {
+    title: 'Related Services',
+    sub: 'Mitigation often connects to other work. Here is where to go next.',
+    cards: [
+      { title: 'Water Damage Restoration', text: 'The full job end to end, from emergency drying through the complete rebuild.', href: '/water-damage-restoration' },
+      { title: 'Mold Removal', text: 'When water sat too long, we find and remove the mold and treat the source.', href: '/mold-removal' },
+      { title: 'Basement Flooding', text: 'Crawlspace and basement water is common here, especially after heavy rain.', href: '/basement-flooding' },
+      { title: 'Sewage Cleanup', text: 'Category 3 black water needs safe removal and full disinfection, not just extraction.', href: '/sewage-cleanup' },
+    ],
+  },
+  reviewsTitle: 'What Your Neighbors Say',
+  reviewsSub: 'Rated 4.9 stars across 40+ Google reviews from homeowners across Fort Mill and the Carolinas.',
+  finalCta: 'Water spreads by the minute. Call now and we will get a crew moving.',
+  contactHeading: 'Get Mitigation Started Now',
+  contactDesc: 'Tell us what happened and where. We will dispatch an IICRC certified crew and walk you through the first steps while we are on the way.',
+  areaTitle: 'Where We Respond',
+  areaSub: 'Based in Fort Mill, serving York County and south Charlotte.',
+  areaInfoHeading: 'Fort Mill Based, Carolinas Covered',
+  areaInfoBlurb: 'Our office sits at 3650 Centre Cir Ste I in Fort Mill, so York County is our backyard. We respond fast across Tega Cay, Rock Hill, Indian Land, Lake Wylie, Clover, York, and Lancaster, plus Charlotte, Ballantyne, Pineville, Matthews, Mint Hill, and Waxhaw. IICRC certified, SC licensed, and insured for work in both Carolinas.',
+  signsCtaLabel: 'Call (980) 277-3700',
+  finalCtaSecondaryLabel: 'Request an Assessment',
+  contactCardTitle: 'Water Mitigation, 24/7',
+  contactCardSub: 'Answered day or night by a real person.',
+  contactTrustItems: ['Answered 24/7', '60 minutes or less response goal', 'IICRC Certified Technicians', 'SC Licensed & Fully Insured', 'Direct Insurance Billing'],
+},
   "storm-damage": {
     hero: { emergencyTag: '24/7 Emergency Storm Damage Response', subtitle: 'Fallen trees, roof and wind damage, hail, or flooding and water in your home? We tarp and board up fast, then handle the full rebuild with one crew from emergency response to finish. We work directly with your insurance, so the claim is one less thing to worry about.', trustSignals: ['40+ 5-Star Google Reviews', 'SC Licensed & Fully Insured', 'IICRC Certified Technicians', 'Insurance Claims Approved'], secondaryCta: 'Request a Free Assessment' },
     timeline: { title: 'What Happens After a Storm Hits', sub: 'Storm damage doesn\'t stop when the rain does. Here\'s how a few hours can turn one broken spot into a much bigger problem.', ctaLabel: 'The faster we start, the more we can save. Call anytime. We\'re here 24/7.', cards: [
